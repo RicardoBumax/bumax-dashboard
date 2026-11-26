@@ -1,9 +1,9 @@
 {
   "periodo": "Novembro 2026",
   "hoje": {
-    "vendas_valor": 1946.05,
-    "vendas_qtd": 7,
-    "atividades": 31
+    "vendas_valor": 4663.17,
+    "vendas_qtd": 3,
+    "atividades": 10
   },
   "comparativo": {
     "mes_anterior": {
@@ -12,7 +12,7 @@
     },
     "mes_atual": {
       "nome": "Novembro 2026",
-      "total": 123277.18
+      "total": 187711.67
     }
   },
   "vendedoras": [
@@ -24,23 +24,23 @@
       "cor2": "#00f2fe",
       "titulo": "Lider do Mes",
       "meta": 165000,
-      "atividades": 88,
-      "ganhos_qtd": 64,
-      "ganhos_valor": 79374.92,
-      "iniciados_qtd": 75,
-      "iniciados_valor": 122550.6,
-      "abertos_qtd": 14,
-      "abertos_valor": 81015.13,
+      "atividades": 117,
+      "ganhos_qtd": 83,
+      "ganhos_valor": 113500.1,
+      "iniciados_qtd": 103,
+      "iniciados_valor": 209397.66,
+      "abertos_qtd": 16,
+      "abertos_valor": 98209.96,
       "atrasados": 0,
-      "perdidos_qtd": 9,
-      "perdidos_valor": 32148.69,
-      "conversao": 87.7,
+      "perdidos_qtd": 16,
+      "perdidos_valor": 67675.74,
+      "conversao": 83.8,
       "atrasados_ok": true,
       "hoje_vendas_qtd": 1,
-      "hoje_vendas_valor": 207.5,
+      "hoje_vendas_valor": 1256.79,
       "hoje_orcado_qtd": 2,
-      "hoje_orcado_valor": 723.97,
-      "hoje_movimentacoes": 8,
+      "hoje_orcado_valor": 9046.94,
+      "hoje_movimentacoes": 3,
       "hoje_atv_ligacao": 0,
       "hoje_atv_whatsapp": 0,
       "hoje_atv_email": 0,
@@ -54,23 +54,23 @@
       "cor2": "#a855f7",
       "titulo": "Vendedora",
       "meta": 165000,
-      "atividades": 85,
-      "ganhos_qtd": 48,
-      "ganhos_valor": 43902.26,
-      "iniciados_qtd": 63,
-      "iniciados_valor": 114522.15,
-      "abertos_qtd": 11,
-      "abertos_valor": 53058.45,
+      "atividades": 112,
+      "ganhos_qtd": 67,
+      "ganhos_valor": 74211.57,
+      "iniciados_qtd": 90,
+      "iniciados_valor": 191859.63,
+      "abertos_qtd": 10,
+      "abertos_valor": 87763.4,
       "atrasados": 0,
-      "perdidos_qtd": 24,
-      "perdidos_valor": 66127.75,
-      "conversao": 66.7,
+      "perdidos_qtd": 33,
+      "perdidos_valor": 78450.97,
+      "conversao": 67,
       "atrasados_ok": true,
-      "hoje_vendas_qtd": 6,
-      "hoje_vendas_valor": 1738.55,
-      "hoje_orcado_qtd": 6,
-      "hoje_orcado_valor": 2933.57,
-      "hoje_movimentacoes": 23,
+      "hoje_vendas_qtd": 2,
+      "hoje_vendas_valor": 3406.38,
+      "hoje_orcado_qtd": 2,
+      "hoje_orcado_valor": 3406.38,
+      "hoje_movimentacoes": 7,
       "hoje_atv_ligacao": 0,
       "hoje_atv_whatsapp": 0,
       "hoje_atv_email": 0,
@@ -80,83 +80,83 @@
   "funil": [
     {
       "etapa": "Fechamento",
-      "qtd": 47,
-      "valor": 90206.1,
+      "qtd": 66,
+      "valor": 127326.63,
       "conv": 100,
       "cor": "#6c63ff"
     },
     {
       "etapa": "Follow-up",
-      "qtd": 41,
-      "valor": 129546.64,
-      "conv": 87.2,
+      "qtd": 54,
+      "valor": 202099.05,
+      "conv": 81.8,
       "cor": "#4facfe"
     },
     {
       "etapa": "Solicitação de Orçamento",
-      "qtd": 33,
-      "valor": 37085.78,
-      "conv": 80.5,
+      "qtd": 41,
+      "valor": 43468.06,
+      "conv": 75.9,
       "cor": "#00d2b2"
     },
     {
       "etapa": "Envio de Proposta",
-      "qtd": 28,
-      "valor": 44661.43,
-      "conv": 84.8,
+      "qtd": 37,
+      "valor": 109899.01,
+      "conv": 90.2,
       "cor": "#ffd60a"
     },
     {
       "etapa": "Negociação",
-      "qtd": 13,
-      "valor": 69646.38,
-      "conv": 46.4,
+      "qtd": 20,
+      "valor": 104437.9,
+      "conv": 54.1,
       "cor": "#00ff95"
     },
     {
       "etapa": "Envio de Amostras",
       "qtd": 1,
       "valor": 0,
-      "conv": 7.7,
+      "conv": 5,
       "cor": "#a855f7"
     }
   ],
   "motivos_perda": [
     {
       "label": "Preço Produto",
-      "pct": 42.4,
+      "pct": 36.7,
       "cor": "#ff4d6d"
     },
     {
       "label": "Sem Previsão de Compra",
-      "pct": 27.3,
+      "pct": 32.7,
       "cor": "#ff9e00"
     },
     {
       "label": "Parou de Responder",
-      "pct": 12.1,
+      "pct": 18.4,
       "cor": "#ffd60a"
     },
     {
       "label": "Comprou outra Marca",
-      "pct": 6.1,
+      "pct": 4.1,
       "cor": "#6c63ff"
     },
     {
       "label": "Preço Frete",
-      "pct": 3,
+      "pct": 2,
       "cor": "#4facfe"
     },
     {
       "label": "diferença de 0,5 centavos por un",
-      "pct": 3,
+      "pct": 2,
       "cor": "#00d2b2"
     },
     {
       "label": "pede orçamento e não retornar, não responde, não atende.",
-      "pct": 3,
+      "pct": 2,
       "cor": "#a855f7"
     }
   ],
-  "atualizado_em": "2026-11-18T17:35:38.8652208-03:00"
+  "atualizado_em": "2026-11-26T14:07:56.7235318-03:00"
 }
