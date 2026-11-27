@@ -1,8 +1,8 @@
 {
   "periodo": "Novembro 2026",
   "hoje": {
-    "vendas_valor": 4445.31,
-    "vendas_qtd": 6,
+    "vendas_valor": 5118,
+    "vendas_qtd": 7,
     "atividades": 14
   },
   "comparativo": {
@@ -12,7 +12,7 @@
     },
     "mes_atual": {
       "nome": "Novembro 2026",
-      "total": 202936.63
+      "total": 203609.32
     }
   },
   "vendedoras": [
@@ -55,19 +55,19 @@
       "titulo": "Vendedora",
       "meta": 165000,
       "atividades": 118,
-      "ganhos_qtd": 69,
-      "ganhos_valor": 76850.26,
+      "ganhos_qtd": 70,
+      "ganhos_valor": 77522.95,
       "iniciados_qtd": 96,
       "iniciados_valor": 200394.56,
-      "abertos_qtd": 11,
-      "abertos_valor": 62993.05,
+      "abertos_qtd": 10,
+      "abertos_valor": 62320.36,
       "atrasados": 0,
       "perdidos_qtd": 36,
       "perdidos_valor": 109117.56,
-      "conversao": 65.7,
+      "conversao": 66,
       "atrasados_ok": true,
-      "hoje_vendas_qtd": 2,
-      "hoje_vendas_valor": 2638.69,
+      "hoje_vendas_qtd": 3,
+      "hoje_vendas_valor": 3311.38,
       "hoje_orcado_qtd": 5,
       "hoje_orcado_valor": 5696.28,
       "hoje_movimentacoes": 10,
@@ -80,8 +80,8 @@
   "funil": [
     {
       "etapa": "Fechamento",
-      "qtd": 70,
-      "valor": 135642.62,
+      "qtd": 71,
+      "valor": 136315.31,
       "conv": 100,
       "cor": "#6c63ff"
     },
@@ -89,21 +89,21 @@
       "etapa": "Follow-up",
       "qtd": 53,
       "valor": 180649.5,
-      "conv": 75.7,
+      "conv": 74.6,
       "cor": "#4facfe"
     },
     {
       "etapa": "Solicitação de Orçamento",
-      "qtd": 47,
-      "valor": 46620.06,
-      "conv": 88.7,
+      "qtd": 45,
+      "valor": 45274.68,
+      "conv": 84.9,
       "cor": "#00d2b2"
     },
     {
       "etapa": "Envio de Proposta",
       "qtd": 39,
       "valor": 107298.32,
-      "conv": 83,
+      "conv": 86.7,
       "cor": "#ffd60a"
     },
     {
@@ -158,5 +158,5 @@
       "cor": "#a855f7"
     }
   ],
-  "atualizado_em": "2026-11-27T16:23:26.7779657-03:00"
+  "atualizado_em": "2026-11-27T16:30:12.6312336-03:00"
 }
