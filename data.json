@@ -1,9 +1,9 @@
 {
   "periodo": "Dezembro 2026",
   "hoje": {
-    "vendas_valor": 13086.1,
-    "vendas_qtd": 11,
-    "atividades": 21
+    "vendas_valor": 14466.1,
+    "vendas_qtd": 12,
+    "atividades": 22
   },
   "comparativo": {
     "mes_anterior": {
@@ -12,7 +12,7 @@
     },
     "mes_atual": {
       "nome": "Dezembro 2026",
-      "total": 27149.75
+      "total": 28529.75
     }
   },
   "vendedoras": [
@@ -54,25 +54,25 @@
       "cor2": "#a855f7",
       "titulo": "Vendedora",
       "meta": 165000,
-      "atividades": 39,
-      "ganhos_qtd": 13,
-      "ganhos_valor": 7329.68,
+      "atividades": 40,
+      "ganhos_qtd": 14,
+      "ganhos_valor": 8709.68,
       "iniciados_qtd": 19,
-      "iniciados_valor": 31885.62,
-      "abertos_qtd": 13,
-      "abertos_valor": 70287.87,
+      "iniciados_valor": 31760.62,
+      "abertos_qtd": 12,
+      "abertos_valor": 68782.87,
       "atrasados": 0,
       "perdidos_qtd": 8,
       "perdidos_valor": 20329.92,
-      "conversao": 61.9,
+      "conversao": 63.6,
       "atrasados_ok": true,
-      "hoje_vendas_qtd": 6,
-      "hoje_vendas_valor": 4371.98,
+      "hoje_vendas_qtd": 7,
+      "hoje_vendas_valor": 5751.98,
       "hoje_orcado_qtd": 7,
       "hoje_orcado_valor": 5557.7,
-      "hoje_movimentacoes": 16,
+      "hoje_movimentacoes": 17,
       "hoje_atv_ligacao": 0,
-      "hoje_atv_whatsapp": 1,
+      "hoje_atv_whatsapp": 2,
       "hoje_atv_email": 0,
       "hoje_atv_proposta": 0
     }
@@ -80,8 +80,8 @@
   "funil": [
     {
       "etapa": "Fechamento",
-      "qtd": 22,
-      "valor": 55646.84,
+      "qtd": 21,
+      "valor": 54266.84,
       "conv": 100,
       "cor": "#6c63ff"
     },
@@ -89,7 +89,7 @@
       "etapa": "Follow-up",
       "qtd": 17,
       "valor": 49162.72,
-      "conv": 77.3,
+      "conv": 81,
       "cor": "#4facfe"
     },
     {
@@ -109,7 +109,7 @@
     {
       "etapa": "Negociação",
       "qtd": 2,
-      "valor": 14927.2,
+      "valor": 14677.2,
       "conv": 25,
       "cor": "#00ff95"
     },
@@ -148,5 +148,5 @@
       "cor": "#4facfe"
     }
   ],
-  "atualizado_em": "2026-12-03T17:18:21.9582509-03:00"
+  "atualizado_em": "2026-12-03T17:22:27.4956861-03:00"
 }
