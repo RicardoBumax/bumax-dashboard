@@ -3,7 +3,7 @@
   "hoje": {
     "vendas_valor": 10638.19,
     "vendas_qtd": 10,
-    "atividades": 19
+    "atividades": 20
   },
   "comparativo": {
     "mes_anterior": {
@@ -54,7 +54,7 @@
       "cor2": "#a855f7",
       "titulo": "Vendedora",
       "meta": 165000,
-      "atividades": 38,
+      "atividades": 39,
       "ganhos_qtd": 13,
       "ganhos_valor": 7329.68,
       "iniciados_qtd": 19,
@@ -70,7 +70,7 @@
       "hoje_vendas_valor": 4371.98,
       "hoje_orcado_qtd": 7,
       "hoje_orcado_valor": 5637.46,
-      "hoje_movimentacoes": 15,
+      "hoje_movimentacoes": 16,
       "hoje_atv_ligacao": 0,
       "hoje_atv_whatsapp": 1,
       "hoje_atv_email": 0,
@@ -148,5 +148,5 @@
       "cor": "#4facfe"
     }
   ],
-  "atualizado_em": "2026-12-03T16:54:18.9215159-03:00"
+  "atualizado_em": "2026-12-03T17:01:19.5831502-03:00"
 }
