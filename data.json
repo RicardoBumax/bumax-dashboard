@@ -3,7 +3,7 @@
   "hoje": {
     "vendas_valor": 2164.62,
     "vendas_qtd": 5,
-    "atividades": 31
+    "atividades": 32
   },
   "comparativo": {
     "mes_anterior": {
@@ -29,18 +29,18 @@
       "ganhos_valor": 27472.04,
       "iniciados_qtd": 27,
       "iniciados_valor": 28993.43,
-      "abertos_qtd": 10,
-      "abertos_valor": 42567.93,
+      "abertos_qtd": 9,
+      "abertos_valor": 32063.26,
       "atrasados": 0,
-      "perdidos_qtd": 8,
-      "perdidos_valor": 51433.96,
-      "conversao": 77.1,
+      "perdidos_qtd": 9,
+      "perdidos_valor": 61938.63,
+      "conversao": 75,
       "atrasados_ok": true,
       "hoje_vendas_qtd": 3,
       "hoje_vendas_valor": 2007.54,
       "hoje_orcado_qtd": 4,
       "hoje_orcado_valor": 2616.87,
-      "hoje_movimentacoes": 9,
+      "hoje_movimentacoes": 10,
       "hoje_atv_ligacao": 0,
       "hoje_atv_whatsapp": 0,
       "hoje_atv_email": 0,
@@ -80,8 +80,8 @@
   "funil": [
     {
       "etapa": "Follow-up",
-      "qtd": 26,
-      "valor": 85110.53,
+      "qtd": 25,
+      "valor": 74605.86,
       "conv": 100,
       "cor": "#6c63ff"
     },
@@ -89,7 +89,7 @@
       "etapa": "Fechamento",
       "qtd": 25,
       "valor": 55421.52,
-      "conv": 96.2,
+      "conv": 100,
       "cor": "#4facfe"
     },
     {
@@ -124,39 +124,39 @@
   "motivos_perda": [
     {
       "label": "Preço Produto",
-      "pct": 40,
+      "pct": 38.1,
       "cor": "#ff4d6d"
     },
     {
       "label": "Sem Previsão de Compra",
-      "pct": 35,
+      "pct": 38.1,
       "cor": "#ff9e00"
     },
     {
       "label": "Conseguiu o material em outra obra.",
-      "pct": 5,
+      "pct": 4.8,
       "cor": "#ffd60a"
     },
     {
       "label": "Parou de Responder",
-      "pct": 5,
+      "pct": 4.8,
       "cor": "#6c63ff"
     },
     {
       "label": "Prazo de Entrega",
-      "pct": 5,
+      "pct": 4.8,
       "cor": "#4facfe"
     },
     {
       "label": "Preço Frete",
-      "pct": 5,
+      "pct": 4.8,
       "cor": "#00d2b2"
     },
     {
       "label": "1000 de diferença ára o concorrente",
-      "pct": 5,
+      "pct": 4.8,
       "cor": "#a855f7"
     }
   ],
-  "atualizado_em": "2026-12-07T16:35:32.1003791-03:00"
+  "atualizado_em": "2026-12-07T16:41:36.6200503-03:00"
 }
