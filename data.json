@@ -3,7 +3,7 @@
   "hoje": {
     "vendas_valor": 2483.25,
     "vendas_qtd": 4,
-    "atividades": 11
+    "atividades": 12
   },
   "comparativo": {
     "mes_anterior": {
@@ -24,13 +24,13 @@
       "cor2": "#00f2fe",
       "titulo": "Lider do Mes",
       "meta": 165000,
-      "atividades": 64,
+      "atividades": 65,
       "ganhos_qtd": 48,
       "ganhos_valor": 60334.75,
-      "iniciados_qtd": 47,
-      "iniciados_valor": 63890.67,
-      "abertos_qtd": 8,
-      "abertos_valor": 38645,
+      "iniciados_qtd": 48,
+      "iniciados_valor": 64328.67,
+      "abertos_qtd": 9,
+      "abertos_valor": 39083,
       "atrasados": 0,
       "perdidos_qtd": 10,
       "perdidos_valor": 63021.66,
@@ -38,9 +38,9 @@
       "atrasados_ok": true,
       "hoje_vendas_qtd": 2,
       "hoje_vendas_valor": 1447.72,
-      "hoje_orcado_qtd": 2,
-      "hoje_orcado_valor": 1447.72,
-      "hoje_movimentacoes": 2,
+      "hoje_orcado_qtd": 3,
+      "hoje_orcado_valor": 1885.72,
+      "hoje_movimentacoes": 3,
       "hoje_atv_ligacao": 0,
       "hoje_atv_whatsapp": 0,
       "hoje_atv_email": 0,
@@ -101,16 +101,16 @@
     },
     {
       "etapa": "Envio de Proposta",
-      "qtd": 19,
-      "valor": 22956.27,
-      "conv": 90.5,
+      "qtd": 21,
+      "valor": 23832.27,
+      "conv": 100,
       "cor": "#ffd60a"
     },
     {
       "etapa": "Negociação",
       "qtd": 7,
       "valor": 21222.15,
-      "conv": 36.8,
+      "conv": 33.3,
       "cor": "#00ff95"
     },
     {
@@ -158,5 +158,5 @@
       "cor": "#a855f7"
     }
   ],
-  "atualizado_em": "2026-12-14T10:49:28.5050152-03:00"
+  "atualizado_em": "2026-12-14T10:51:09.8931102-03:00"
 }
